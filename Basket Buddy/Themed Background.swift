@@ -7,20 +7,12 @@
 
 import SwiftUI
 
-struct Themed_Background: View {
-    @EnvironmentObject var settings: App_Settings
-
-    var body: some View {
-        Group {
-            switch settings.theme {
-            case .colored:
-                App_Background()
-            case .light:
-                Color.white
-            case .dark:
-                Color.black
-            }
-        }
-        .ignoresSafeArea()
-    }
+struct Theme_Background {
+    static let colors: [String: Color] = [
+        "Light": .white,
+        "Red": .red.opacity(0.5),
+        "Mint": .green.opacity(0.5),
+        "Yellow": .yellow.opacity(0.5)
+    ]
 }
+

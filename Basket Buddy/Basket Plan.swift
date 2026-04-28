@@ -5,14 +5,12 @@
 //  Created by Guelos, Rwyn on 2026-04-28.
 //
 
-import SwiftUI
+import Foundation
 
-struct Basket_Plan: View {
-    var body: some View {
-        Text(/*@START_MENU_TOKEN@*/"Hello, World!"/*@END_MENU_TOKEN@*/)
-    }
-}
+struct Basket_Plan: Identifiable {
+    let id = UUID()
 
-#Preview {
-    Basket_Plan()
+    var title: String
+    var date: Date
+    var items: [Basket_Buddy_Item]
 }
